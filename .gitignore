@@ -1,0 +1,11 @@
+# Ignore Java compiled files
+*.class
+bin/
+*.jar
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore system junk files
+Thumbs.db
+.DS_Store
